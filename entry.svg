@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">A day in motion — 25 November 2026</title>
+  <desc id="desc">Four world stories from Wednesday 25 November 2026: a fatal tanker fire near Cairo, Shenzhou-24 carrying Pakistan's first astronaut to China's space station, an Australia–Solomon Islands security pact, and proposed US tariffs on fourteen trading partners.</desc>
+  <defs>
+    <linearGradient id="mast" x2="0" y2="1"><stop stop-color="#152b3a"/><stop offset="1" stop-color="#0c1b27"/></linearGradient>
+    <linearGradient id="fire" x2="0" y2="1"><stop stop-color="#fd8150"/><stop offset=".55" stop-color="#f0523c"/><stop offset="1" stop-color="#8f2d32"/></linearGradient>
+    <linearGradient id="space" x2="1" y2="1"><stop stop-color="#123b56"/><stop offset="1" stop-color="#0d2335"/></linearGradient>
+    <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#dbe8d8"/><stop offset="1" stop-color="#bcd4cd"/></linearGradient>
+    <pattern id="grain" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="3" cy="7" r=".7" fill="#fff" opacity=".12"/><circle cx="31" cy="19" r=".6" fill="#0b1720" opacity=".12"/><path d="M9 36h7M35 4h5" stroke="#fff" stroke-opacity=".05"/></pattern>
+    <clipPath id="cairoClip"><rect x="44" y="246" width="462" height="622" rx="14"/></clipPath>
+    <clipPath id="spaceClip"><rect x="526" y="246" width="454" height="300" rx="14"/></clipPath>
+    <clipPath id="pactClip"><rect x="526" y="568" width="454" height="300" rx="14"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" fill="#eee8da"/>
+  <rect width="1024" height="215" fill="url(#mast)"/>
+  <path d="M0 211H1024" stroke="#f5c66f" stroke-width="4"/>
+  <text x="52" y="48" fill="#79d4d1" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.4">WORLD BRIEF</text>
+  <text x="972" y="48" text-anchor="end" fill="#f0ebdf" font-family="Arial,sans-serif" font-size="16" font-weight="600">WEDNESDAY · 25 NOVEMBER 2026</text>
+  <text x="52" y="123" fill="#f3eee2" font-family="Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="-1.6">A DAY IN MOTION</text>
+  <text x="54" y="167" fill="#b9c8c8" font-family="Arial,sans-serif" font-size="20">A deadly Cairo blaze. A first reaches orbit. A Pacific pact is signed.</text>
+  <g opacity=".25" fill="none" stroke="#79d4d1">
+    <circle cx="910" cy="133" r="48" stroke-width="1.5"/><ellipse cx="910" cy="133" rx="70" ry="24" transform="rotate(-24 910 133)"/><path d="M854 160Q911 110 971 118"/>
+  </g>
+  <circle cx="966" cy="119" r="3.5" fill="#f5c66f"/>
+
+  <!-- Cairo: a non-graphic editorial rendering of the highway fire -->
+  <g clip-path="url(#cairoClip)">
+    <rect x="44" y="246" width="462" height="622" fill="#132534"/>
+    <rect x="44" y="246" width="462" height="382" fill="#183446"/>
+    <circle cx="357" cy="427" r="104" fill="#e95b41" opacity=".19"/>
+    <circle cx="357" cy="427" r="72" fill="#f16d45" opacity=".24"/>
+    <path d="M44 552L91 500l31 22 48-68 44 58 36-33 50 66 39-49 45 47 42-46 80 63v70H44z" fill="#263d47"/>
+    <path d="M66 528v-35h19v35m35-7v-49h25v49m78-12v-32h20v32m38-3v-59h29v59m63-7v-39h22v39m42 3v-47h30v47" fill="#1b303c"/>
+    <g fill="#f4c66e" opacity=".85"><rect x="77" y="508" width="4" height="6"/><rect x="130" y="491" width="5" height="7"/><rect x="262" y="490" width="5" height="7"/><rect x="393" y="489" width="5" height="7"/><rect x="441" y="491" width="5" height="7"/></g>
+    <path d="M48 603Q171 564 279 610t238 2" fill="none" stroke="#0b141d" stroke-width="88"/>
+    <path d="M48 603Q171 564 279 610t238 2" fill="none" stroke="#d8cbb0" stroke-width="2" stroke-dasharray="13 14" opacity=".8"/>
+    <path d="M191 603c4-31 32-55 62-54 19 0 34 6 47 19-8 13-23 20-40 18-13-2-23 4-29 17z" fill="url(#fire)"/>
+    <path d="M233 589c-5-37 23-60 42-83 3 26 20 31 18 55 15-14 22-27 22-44 18 20 15 46 4 72z" fill="#ffb34f"/>
+    <path d="M250 582c1-22 17-34 25-49 5 15 17 22 16 39 10-10 14-15 15-24 11 14 5 27-1 37z" fill="#fff0b0"/>
+    <g fill="#72818a" opacity=".78">
+      <ellipse cx="267" cy="481" rx="36" ry="19"/><ellipse cx="290" cy="455" rx="46" ry="24"/><ellipse cx="324" cy="431" rx="53" ry="28"/><ellipse cx="362" cy="409" rx="42" ry="24"/>
+    </g>
+    <g fill="#8d9aa0" opacity=".44"><circle cx="260" cy="456" r="28"/><circle cx="302" cy="428" r="33"/><circle cx="342" cy="395" r="36"/><circle cx="382" cy="377" r="31"/></g>
+    <g transform="translate(91 574)">
+      <rect x="0" y="-34" width="116" height="34" rx="7" fill="#e6dfcf"/>
+      <path d="M116-34h31l23 22V0h-54z" fill="#f1e9d8"/><path d="M134-29h12l15 15h-27z" fill="#5f9da8"/>
+      <rect x="8" y="-28" width="74" height="22" rx="4" fill="#da6045"/>
+      <circle cx="28" cy="3" r="10" fill="#0c1720"/><circle cx="139" cy="3" r="10" fill="#0c1720"/>
+      <circle cx="28" cy="3" r="4" fill="#aeb8b7"/><circle cx="139" cy="3" r="4" fill="#aeb8b7"/>
+      <text x="18" y="-11" fill="#fff1d7" font-family="Arial,sans-serif" font-size="11" font-weight="700">FUEL</text>
+    </g>
+    <rect x="44" y="624" width="462" height="244" fill="#101e2a"/>
+    <text x="72" y="667" fill="#f4c66e" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.1">CAIRO, EGYPT · RING ROAD</text>
+    <text x="72" y="731" fill="#f4eee1" font-family="Arial,sans-serif" font-size="27" font-weight="800">TANKER FIRE</text>
+    <text x="72" y="809" fill="#ff7855" font-family="Arial,sans-serif" font-size="68" font-weight="800">31</text>
+    <text x="177" y="785" fill="#f4eee1" font-family="Arial,sans-serif" font-size="23" font-weight="700">killed</text>
+    <text x="177" y="817" fill="#c4cecc" font-family="Arial,sans-serif" font-size="16">in a highway blaze</text>
+    <text x="72" y="846" fill="#9dadae" font-family="Arial,sans-serif" font-size="13">AP · 25 NOV</text>
+    <rect x="44" y="246" width="462" height="622" fill="url(#grain)" opacity=".5"/>
+  </g>
+  <rect x="44" y="246" width="462" height="622" rx="14" fill="none" stroke="#d2c9b8" stroke-width="1.5"/>
+
+  <!-- Shenzhou-24: crewed launch and the first foreign member of Tiangong -->
+  <g clip-path="url(#spaceClip)">
+    <rect x="526" y="246" width="454" height="300" fill="url(#space)"/>
+    <g fill="#f0e6c9"><circle cx="580" cy="282" r="1.6"/><circle cx="649" cy="323" r="1.4"/><circle cx="715" cy="272" r="1.8"/><circle cx="834" cy="316" r="1.4"/><circle cx="947" cy="282" r="1.8"/><circle cx="890" cy="346" r="1.2"/><circle cx="765" cy="349" r="1.2"/></g>
+    <path d="M520 465Q633 420 741 459t239-7v110H520z" fill="#176d75"/>
+    <path d="M520 477Q633 432 741 471t239-7" fill="none" stroke="#64c7bf" stroke-width="3" opacity=".8"/>
+    <g transform="translate(758 281) rotate(9)">
+      <path d="M0 106L22 43 43 106z" fill="#f1e8d8" stroke="#f1e8d8" stroke-width="2"/>
+      <path d="M22 43Q24 13 32 0Q41 14 43 43z" fill="#e75c45"/>
+      <rect x="14" y="53" width="17" height="31" rx="3" fill="#3d8993"/>
+      <path d="M14 77L0 109h14l9-22 11 22h13L31 77z" fill="#d7d6c8"/>
+      <path d="M17 105l5 22 5-22z" fill="#ffbd60"/><path d="M20 105l2 12 3-12z" fill="#fff0b3"/>
+      <path d="M14 57L-3 72l5 7 14-8m15-14 17 15-5 7-13-8" fill="#f1e8d8"/>
+    </g>
+    <g transform="translate(843 292)">
+      <rect x="0" y="22" width="63" height="8" rx="4" fill="#e3ded0"/><rect x="15" y="0" width="32" height="51" rx="14" fill="#d8d5c7"/>
+      <rect x="-27" y="13" width="29" height="25" fill="#347fb2"/><path d="M-27 13l29 25m0-25-29 25m14-25v25m-14-13h29" stroke="#e9e9d7" stroke-width="2"/>
+      <rect x="63" y="13" width="29" height="25" fill="#24733d"/><path d="M77 19a7 7 0 1 0 9 9 6 6 0 1 1-9-9m13-1 1.7 4.5 4.6.2-3.6 2.8 1.3 4.4-4-2.5-3.8 2.7 1-4.5-3.7-2.6 4.6-.5z" fill="#f5f3e4"/>
+    </g>
+    <text x="548" y="489" fill="#70d6d1" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">CHINA + PAKISTAN · SPACE</text>
+    <text x="548" y="520" fill="#f3eddf" font-family="Arial,sans-serif" font-size="22" font-weight="800">SHENZHOU‑24</text>
+    <text x="548" y="540" fill="#d0d9d5" font-family="Arial,sans-serif" font-size="14">First foreign astronaut joins Tiangong</text>
+    <rect x="526" y="246" width="454" height="300" fill="url(#grain)" opacity=".42"/>
+  </g>
+  <rect x="526" y="246" width="454" height="300" rx="14" fill="none" stroke="#91bac0" stroke-width="1.5"/>
+
+  <!-- Pacific treaty: paper, flags and the place of signing -->
+  <g clip-path="url(#pactClip)">
+    <rect x="526" y="568" width="454" height="300" fill="url(#leaf)"/>
+    <path d="M813 585h125v127H813z" fill="#f5f0e4" stroke="#8ea79e" stroke-width="2"/>
+    <path d="M829 607h93m-93 13h84m-84 14h90m-90 14h72" stroke="#a9b7aa" stroke-width="3" stroke-linecap="round"/>
+    <text x="829" y="675" fill="#244c48" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".8">SECURITY TREATY</text>
+    <path d="M842 695q22-17 38 0t34-3" fill="none" stroke="#416e68" stroke-width="2.5"/>
+    <g transform="translate(835 718)">
+      <rect x="0" y="0" width="54" height="33" fill="#28517d"/>
+      <path d="M0 0l54 33M54 0L0 33M27 0v33M0 16.5h54" stroke="#f1eee0" stroke-width="4"/>
+      <path d="M0 0l54 33M54 0L0 33M27 0v33M0 16.5h54" stroke="#ca5748" stroke-width="1.5"/>
+      <circle cx="39" cy="21" r="2.2" fill="#fff"/><circle cx="45" cy="28" r="2" fill="#fff"/><circle cx="48" cy="16" r="1.8" fill="#fff"/>
+    </g>
+    <g transform="translate(899 718)">
+      <rect x="0" y="0" width="54" height="33" fill="#2d8a58"/>
+      <path d="M0 0h54v33H0z" fill="#2d8a58"/><path d="M0 0h54L0 33z" fill="#2a73a6"/><path d="M0 0l54 33" stroke="#f1cf65" stroke-width="4"/>
+      <g fill="#f4f0df"><path d="M11 8l1.4 3.4 3.7.1-2.9 2.3 1 3.5-3.2-1.9-3 2 .8-3.5-2.8-2.1 3.6-.3z"/><path d="M25 8l1.1 2.7 3 .1-2.3 1.8.8 2.8-2.6-1.6-2.4 1.6.7-2.8-2.3-1.7 2.9-.3z"/></g>
+    </g>
+    <circle cx="604" cy="635" r="60" fill="#f4f0e4" opacity=".8"/>
+    <path d="M546 637q27-31 59-1l23 23q-13 12-25 1l-18-14-15 7q-12 1-24-16zm30-28 16-17q6-6 12 0l9 10 14-8q9-5 14 4l-19 17-15 2-13 13" fill="none" stroke="#376b66" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="548" y="751" fill="#32645f" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">CANBERRA · SOUTH PACIFIC</text>
+    <text x="548" y="788" fill="#162c31" font-family="Arial,sans-serif" font-size="22" font-weight="800">A NEW SECURITY PACT</text>
+    <text x="548" y="818" fill="#284f4e" font-family="Arial,sans-serif" font-size="15">Australia + Solomon Islands · 25 Nov</text>
+    <rect x="526" y="568" width="454" height="300" fill="url(#grain)" opacity=".26"/>
+  </g>
+  <rect x="526" y="568" width="454" height="300" rx="14" fill="none" stroke="#96afa5" stroke-width="1.5"/>
+
+  <!-- Trade: a same-day proposal, clearly distinguished from a tariff already in force -->
+  <rect x="44" y="891" width="936" height="94" rx="12" fill="#f2c66e"/>
+  <g transform="translate(69 912)">
+    <circle cx="25" cy="26" r="23" fill="#183346"/>
+    <path d="M6 27h38M25 4c-8 7-11 15-11 23s3 17 11 23m0-46c8 7 11 15 11 23s-3 17-11 23M10 14h30M10 38h30" fill="none" stroke="#8cd2c6" stroke-width="1.5"/>
+  </g>
+  <text x="137" y="925" fill="#22313a" font-family="Arial,sans-serif" font-size="15" font-weight="800" letter-spacing="1">TRADE WATCH · WASHINGTON</text>
+  <text x="137" y="956" fill="#152632" font-family="Arial,sans-serif" font-size="22" font-weight="800">US proposes tariffs on 14 trading partners</text>
+  <text x="949" y="933" text-anchor="end" fill="#273c43" font-family="Arial,sans-serif" font-size="14" font-weight="700">CHINA + EU</text>
+  <text x="949" y="957" text-anchor="end" fill="#4f6263" font-family="Arial,sans-serif" font-size="13">among those named</text>
+  <text x="48" y="1010" fill="#6a716c" font-family="Arial,sans-serif" font-size="12">A single date. Four fronts: emergency, exploration, diplomacy, trade.</text>
+  <text x="976" y="1010" text-anchor="end" fill="#6a716c" font-family="Arial,sans-serif" font-size="12">SOURCES: AP · ABC · AXIOS</text>
+</svg>
